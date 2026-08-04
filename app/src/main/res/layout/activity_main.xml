@@ -114,5 +114,10 @@
         android:layout_width="32dp"
         android:layout_height="31dp"
         android:background="@mipmap/ic_perfil_round" />
-        android:src="@mipmap/ic_button_round" />
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@mipmap/ic_perfil_round" />
+
 </LinearLayout>
