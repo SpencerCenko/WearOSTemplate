@@ -41,6 +41,7 @@ class MainActivity : ComponentActivity() {
             val tempoSegundos = 900L
             salvarCorrida(distanciaKm, tempoSegundos)
             Toast.makeText(this, "Corrida salva!", Toast.LENGTH_SHORT).show()
+
         }
     }
     private fun calcularRitmo(distanciaKm: Double, tempoSegundos:
