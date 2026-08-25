@@ -66,6 +66,7 @@ class MainActivity : ComponentActivity() {
 
     private var corridaEmAndamento = false
 
+
     private var tempoInicio: Long = 0L
 
     private var distanciaTotalMetros = 0.0
@@ -182,6 +183,10 @@ class MainActivity : ComponentActivity() {
         btnStop.setOnClickListener {
 
             encerrarCorrida()
+        }
+
+        btnStart.setOnClickListener {
+            verificarPermissaoEIniciarCorrida()
         }
     }
 
