@@ -1,124 +1,105 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
+
+<ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:gravity="center"
-    android:orientation="vertical">
+    android:fillViewport="true">
 
-    <TextView
-        android:id="@+id/txtTitulo"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-
-        android:text="Tempo"
-        android:textSize="10sp"
-        android:textStyle="bold" />
-
-    <TextView
-        android:id="@+id/txtTitulo2"
-        android:layout_width="wrap_content"
-        android:layout_height="57dp"
-        android:layout_marginBottom="16dp"
-        android:text="00:00"
-        android:textSize="30sp"
-        android:textStyle="bold" />
     <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal">
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="16dp">
 
         <TextView
-            android:id="@+id/txtTitulo3"
+            android:id="@+id/txtTitulo"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="🏃Distância"
-            android:textColor="#00FFBA"
-            android:textSize="10sp"
+            android:text="Minha Corrida"
+            android:textSize="20sp"
             android:textStyle="bold"
-            android:layout_marginRight="30sp"/>
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"/>
 
         <TextView
-            android:id="@+id/txtTitulo5"
+            android:id="@+id/txtTempo"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="🔥Calorias"
-            android:textColor="#00FFBA"
-            android:textSize="10sp"
+            android:text="00:00"
+            android:textSize="28sp"
             android:textStyle="bold"
-            android:layout_marginRight="30sp"/>
-        />
-
+            android:layout_marginBottom="4dp"/>
 
         <TextView
-            android:id="@+id/txtTitulo6"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="❤BPM"
-            android:textColor="#00FFBA"
-            android:textSize="10sp"
-            android:textStyle="bold" />
-</LinearLayout>
-    <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal">
-    <TextView
-        android:id="@+id/txtTitulo9"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginBottom="16dp"
-        android:text="--"
-        android:textColor="#00FFBA"
-        android:textSize="10sp"
-        android:textStyle="bold"
-        android:layout_marginRight="70sp"/>
-        <TextView
-            android:id="@+id/txtTitulo8"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="16dp"
-            android:text="--"
-            android:textColor="#00FFBA"
-            android:textSize="10sp"
-            android:textStyle="bold"
-            android:layout_marginRight="70sp"/>/>
+            android:text="Tempo"
+            android:textSize="12sp"
+            android:layout_marginBottom="12dp"/>
 
         <TextView
-            android:id="@+id/txtTitulo7"
+            android:id="@+id/txtDistancia"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="16dp"
-            android:text="--"
-            android:textColor="#00FFBA"
-            android:textSize="10sp"
-            android:textStyle="bold" />
+            android:text="0.00 km"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Distância"
+            android:textSize="12sp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/txtRitmo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-- min/km"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ritmo médio"
+            android:textSize="12sp"
+            android:layout_marginBottom="16dp"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnStart"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@mipmap/ic_button"
+                android:text="Iniciar"/>
+
+            <Button
+                android:id="@+id/btnStop"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Parar"
+                android:background="@mipmap/ic_pause_round"
+                android:layout_marginStart="8dp"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnPerfil"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Perfil"
+            android:background="@mipmap/ic_perfil_round"
+            android:layout_marginTop="8dp"/>
+
     </LinearLayout>
 
-    <Button
-        android:id="@+id/btnPlay"
-        android:layout_width="50sp"
-        android:layout_height="50sp"
-        android:background="@mipmap/ic_button_round"
-        android:src="@mipmap/ic_button" />
-
-
-    <LinearLayout
-        android:layout_width="59dp"
-        android:layout_height="15dp"
-        android:orientation="horizontal">
-
-    </LinearLayout>
-    <Button
-        android:id="@+id/btnPerfil"
-        android:layout_width="32dp"
-        android:layout_height="31dp"
-        android:background="@mipmap/ic_perfil_round" />
-
-    <Button
-        android:id="@+id/btnStop"
-        android:layout_width="32dp"
-        android:layout_height="33dp"
-        android:background="@mipmap/ic_pause_round" />
-
-</LinearLayout>
+</ScrollView>
